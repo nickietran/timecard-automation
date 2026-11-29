@@ -10,7 +10,7 @@ The workflow is built twice: as an **Excel VBA macro** that the whole payroll te
 
 ## The problem
 
-I work as an Accounting Associate at a staffing company. Each payroll cycle, our team used to pivot timecards, calculate client billing and look for lunch-penalty cases by hand in Excel. That meant retyping totals, splitting files client by client, and reading every shift to check whether a meal break was missing, too short, or too late. One wrong total or one missed lunch case meant pay or billing was wrong, and the error was only found when someone checked the numbers again by hand.
+I work as a Payroll Coordinator at a staffing company. Each payroll cycle, our team used to pivot timecards, calculate client billing and look for lunch-penalty cases by hand in Excel. That meant retyping totals, splitting files client by client, and reading every shift to check whether a meal break was missing, too short, or too late. One wrong total or one missed lunch case meant pay or billing was wrong, and the error was only found when someone checked the numbers again by hand.
 
 I built this tool for the team I work on, starting from the exact Excel process we already used. The VBA macro runs where the team already works, in Excel. I then rebuilt the same workflow in Python so the rules could be tested the same way every time, instead of checked by hand.
 
@@ -97,7 +97,7 @@ One row per shift:
 | Column | Example | Notes |
 |---|---|---|
 | `employee_id` | E001 | |
-| `employee_name` | Alex Morgan | |
+| `employee_name` | Rowan Ellis | |
 | `client` | Acme Labs | |
 | `work_date` | 2026-11-16 | YYYY-MM-DD |
 | `time_in`, `time_out` | 08:00, 16:30 | 24-hour time; overnight shifts are handled |

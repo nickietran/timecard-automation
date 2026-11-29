@@ -1,7 +1,7 @@
 employee_id,employee_name,client,work_date,time_in,meal_out,meal_in,time_out,bill_rate,pay_rate
-E001,Alex Morgan,Acme Labs,2026-11-16,08:00,12:00,12:30,16:30,42.50,28.00
-E001,Alex Morgan,Acme Labs,2026-11-17,08:00,12:00,12:30,16:30,42.50,28.00
-E001,Alex Morgan,Acme Labs,2026-11-18,08:00,,,15:00,42.50,28.00
+E001,Rowan Ellis,Acme Labs,2026-11-16,08:00,12:00,12:30,16:30,42.50,28.00
+E001,Rowan Ellis,Acme Labs,2026-11-17,08:00,12:00,12:30,16:30,42.50,28.00
+E001,Rowan Ellis,Acme Labs,2026-11-18,08:00,,,15:00,42.50,28.00
 E002,Jordan Lee,Acme Labs,2026-11-16,09:00,13:00,13:20,17:30,38.00,25.00
 E002,Jordan Lee,Acme Labs,2026-11-17,09:00,13:00,13:30,17:30,38.00,25.00
 E003,Sam Rivera,Acme Labs,2026-11-16,07:00,11:00,11:30,19:00,40.00,26.50
