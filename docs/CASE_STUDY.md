@@ -2,7 +2,7 @@
 
 ## Problem
 
-I work as a Payroll Coordinator at a staffing company. Each payroll cycle, our team pivoted timecards, calculated client billing and checked lunch-penalty cases by hand in Excel. The work was slow, it was easy to mistype a total, and a missed lunch case meant pay or billing was wrong. The check only happened when someone read the numbers again by hand.
+I work as an Accounting Associate at a staffing company. Each payroll cycle, our team pivoted timecards, calculated client billing and checked lunch-penalty cases by hand in Excel. The work was slow, it was easy to mistype a total, and a missed lunch case meant pay or billing was wrong. The check only happened when someone read the numbers again by hand.
 
 The users are the payroll team — including me. The tool had to fit the way the team already worked, not ask the team to learn a new system.
 
