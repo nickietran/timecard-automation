@@ -1,5 +1,23 @@
 # Timecard Automation
 
+**Turn a payroll cycle's timecards into client billing, one file per client, and a list of meal-period cases to review.**
+
+![How the tool works on the fictional sample: 18 shifts become a billing pivot, three client files, and 7 shifts flagged for review](docs/how-it-works.gif)
+
+*Animated walkthrough of one run on the fictional sample data. Every number in it comes from the tool's real output.*
+
+### At a glance
+
+| | |
+|---|---|
+| **Users** | The payroll team at a staffing company, which I am part of |
+| **Problem** | Billing pivots, per-client files and lunch-penalty checks were done by hand in Excel each payroll cycle |
+| **What I built** | An Excel VBA macro the team uses in live work, then the same workflow in Python so the rules can be tested |
+| **Quality** | 27 automated tests on the Python version; the VBA version was checked by hand on the sample data |
+| **Scope decision** | The tool flags cases and shows the premium owed; a person reviews every flag before payroll runs |
+| **Full story** | [docs/CASE_STUDY.md](docs/CASE_STUDY.md): problem, decisions, what I learned |
+| **Companion tool** | [timecard-checker](https://github.com/nickietran/timecard-checker) screens the weekly punch export before payroll |
+
 A tool that automates three manual, error-prone payroll tasks at a staffing company:
 
 1. **Billing pivot** – totals hours worked and billing amount per client and per worker.
@@ -36,7 +54,9 @@ timecard-automation/
 ├── vba/
 │   └── TimecardAutomation.bas    Excel VBA version
 ├── docs/
-│   └── CASE_STUDY.md             Problem, decisions and what I learned
+│   ├── CASE_STUDY.md             Problem, decisions and what I learned
+│   ├── how-it-works.gif          Animated walkthrough of one run
+│   └── demo.gif                  Terminal run and test results
 ├── sample_timecards.csv          Sample input (CSV)
 ├── sample_timecards.xlsx         Sample input (Excel, sheet "Timecards")
 ├── sample_output/                Results produced from the sample input
@@ -63,6 +83,8 @@ python3 timecard_automation.py sample_timecards.xlsx --out output
 ```
 
 The input can be a `.csv` file or an `.xlsx` file with a sheet named `Timecards`.
+
+![Terminal run: the tool processes the sample, writes the output files, and all 27 tests pass](docs/demo.gif)
 
 Example output, on the fictional sample data:
 
