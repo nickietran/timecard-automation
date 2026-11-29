@@ -1,0 +1,19 @@
+employee_id,employee_name,client,work_date,time_in,meal_out,meal_in,time_out,bill_rate,pay_rate
+E001,Alex Morgan,Acme Labs,2026-11-16,08:00,12:00,12:30,16:30,42.50,28.00
+E001,Alex Morgan,Acme Labs,2026-11-17,08:00,12:00,12:30,16:30,42.50,28.00
+E001,Alex Morgan,Acme Labs,2026-11-18,08:00,,,15:00,42.50,28.00
+E002,Jordan Lee,Acme Labs,2026-11-16,09:00,13:00,13:20,17:30,38.00,25.00
+E002,Jordan Lee,Acme Labs,2026-11-17,09:00,13:00,13:30,17:30,38.00,25.00
+E003,Sam Rivera,Acme Labs,2026-11-16,07:00,11:00,11:30,19:00,40.00,26.50
+E004,Taylor Kim,Northwind Clinic,2026-11-16,07:00,12:30,13:00,15:30,45.00,30.00
+E004,Taylor Kim,Northwind Clinic,2026-11-17,07:00,11:00,11:30,15:30,45.00,30.00
+E005,Casey Nguyen,Northwind Clinic,2026-11-16,22:00,02:00,02:30,06:30,52.00,34.00
+E005,Casey Nguyen,Northwind Clinic,2026-11-17,22:00,02:00,02:30,06:30,52.00,34.00
+E006,Riley Patel,Northwind Clinic,2026-11-16,10:00,,,15:00,45.00,30.00
+E006,Riley Patel,Northwind Clinic,2026-11-17,10:00,,,16:00,45.00,30.00
+E007,Morgan Diaz,Bluebird Research,2026-11-16,08:30,12:30,13:00,17:00,48.00,32.00
+E007,Morgan Diaz,Bluebird Research,2026-11-17,08:30,12:30,13:00,17:00,48.00,32.00
+E008,Jamie Chen,Bluebird Research,2026-11-16,06:00,10:30,11:00,18:00,48.00,32.00
+E008,Jamie Chen,Bluebird Research,2026-11-17,06:00,10:30,11:00,14:30,48.00,32.00
+E009,Drew Walker,Bluebird Research,2026-11-16,09:00,13:00,13:15,17:00,44.00,29.00
+E009,Drew Walker,Bluebird Research,2026-11-17,09:00,13:00,13:30,17:30,44.00,29.00
